@@ -45,8 +45,8 @@ jobs:
         with:
           gap-version: ${{ matrix.gap-version }}
       - name: "Clone packages"
-        # The devel versions may need a newer GAP than typeset does (digraphs
-        # needs 4.13), so the minimal GAP is tested with its bundled packages.
+        # The devel versions may need a newer GAP than typeset does, so the
+        # minimal GAP is tested with its bundled packages.
         if: ${{ matrix.gap-version != 'minimal' }}
         uses: gap-actions/install-pkg@v1
         with:
