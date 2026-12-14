@@ -83,7 +83,7 @@ PackageDoc := rec(
 ),
 
 Dependencies := rec(
-  GAP := ">= 4.11",
+  GAP := ">= 4.12",
   NeededOtherPackages := [ ],
   SuggestedOtherPackages := [["digraphs", ">=1.5.0"],],
   NeededSystemPackages := rec( Ubuntu := [["dot2tex"],  ["preview-latex-style"], ["texlive-pictures"]] ),
