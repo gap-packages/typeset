@@ -49,7 +49,6 @@ DeclareGlobalFunction("MathJax");
 #! @Arguments str
 DeclareGlobalFunction("Overleaf");
 
-#! @Subsection Constants and Helper Functions
 #! @Description
 #!   Replaces reserved characters within a URI
 #!   component <A>raw</A> as per RFC-3986.
