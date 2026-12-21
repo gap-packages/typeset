@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <br/>
 
+## 1.3.0 (2026-12-21)
+
+- Typesetting of digraphs and `Dot2Tex` now also work if the digraphs package
+  is loaded after typeset; they are implemented as a package extension
+- Raised the minimum GAP version to 4.13, the first with package extensions
+- Fixed misspellings in documentation and info messages
+- Updated the GPL license text, which no longer gives the FSF's former
+  postal address
+
 ## 1.2.4 (2026-04-28)
 
 - Added Olexandr Konovalov as well as the GAP Team as package maintainers
