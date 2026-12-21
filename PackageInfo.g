@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "typeset",
 Subtitle := "Automatic typesetting framework for common GAP objects, with LaTeX generation",
-Version := "1.2.4",
-Date := "28/04/2026", # dd/mm/yyyy format
+Version := "1.3.0",
+Date := "21/12/2026", # dd/mm/yyyy format
 License := "GPL-2.0-or-later",
 
 Persons := [
