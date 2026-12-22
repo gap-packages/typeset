@@ -13,7 +13,7 @@
 #! @Description
 #!   Renders a given LaTeX string <A>str</A> in a LaTeX environment,
 #!   providing a visual example of what the string would look like
-#!   in a paper. By default, this involved creating a HTML file that
+#!   in a paper. By default, this involves creating a HTML file that
 #!   includes the MathJax script, but the &GAP; option <A>output</A> can be
 #!   passed to change the rendering method.
 #!
@@ -36,7 +36,7 @@ DeclareGlobalFunction("RenderLatex");
 DeclareGlobalFunction("PDFLatex");
 
 #! @Description
-#!   Renders a given LaTeX string <A>str</A> in a HTML file,
+#!   Renders a given LaTeX string <A>str</A> in an HTML file,
 #!   making use of the MathJax and TikzJax scripts.
 #!
 #! @Arguments str
