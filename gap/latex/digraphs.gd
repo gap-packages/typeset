@@ -4,9 +4,9 @@
 #! @Chapter LaTeX Generation
 #! @Section Digraphs Integration
 #!
-#! <Package>digraphs</Package> is a powerful, widely-used packages, implementing
+#! <Package>digraphs</Package> is a powerful, widely-used package, implementing
 #! helpful functionality to work with directed graphs amongst other objects. Due to
-#! it's popularity, and as a way to demonstrate how <Package>typeset</Package> can
+#! its popularity, and as a way to demonstrate how <Package>typeset</Package> can
 #! be integrated with external packages, the following functions have been implemented
 #! to allow directed graphs to be converted into LaTeX representations.
 #!
@@ -14,7 +14,7 @@
 #! <Ref BookName="digraphs" Func="DotDigraph" />, which generates the DOT string
 #! representing a digraph. This is then used to either convert it to a tikz representation
 #! via the command-line tool dot2tex (using the &GAP; option `digraphOut := "dot2tex"`), or
-#! simply wrapping it up in a dot2tex environment provided by the LaTeX package dot2texi
+#! simply wrap it up in a dot2tex environment provided by the LaTeX package dot2texi
 #! which will compile the wrapped DOT input into tikz during compilation of the LaTeX file
 #! itself.
 #!

@@ -30,7 +30,7 @@
 #!  * Generators for FP, PC, Matrix and Permutation Groups
 #!  * Associative Words in Letter Representation
 #!
-#! It should also be noted that <Ref Func="Typeset" /> does fallback to the core library
+#! It should also be noted that <Ref Func="Typeset" /> does fall back to the core library
 #! function <Ref BookName="ref" Func="ViewString" />, which can be used for any types which
 #! do not require LaTeX-specific formatting to be renderable in math mode (e.g. floats).
 
@@ -84,7 +84,7 @@ DeclareGlobalFunction("GenNameAssocLetterLatex");
 #!   passed list of letters <A>names</A>, and a list of reserved numbers <A>tseed</A> (typically
 #!   empty for initial calls).
 #!
-#!   This method is essentially a LaTeX-specific implementation of the the undocumented function
+#!   This method is essentially a LaTeX-specific implementation of the undocumented function
 #!   `NiceStringAssocWord`.
 #!
 #! @Arguments l, names, tseed

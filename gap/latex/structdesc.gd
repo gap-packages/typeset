@@ -5,7 +5,7 @@
 #!
 #! While <Ref BookName="ref" Func="StructureDescription"/> provides powerful functionality
 #! in calculating the structure description of an input group, the returned string is simply
-#! raw text, and does not look good when rendered in typical typesetting environment.
+#! raw text, and does not look good when rendered in a typical typesetting environment.
 #!
 #! To improve this, the following functions have been written to help convert the structure
 #! description strings into typesettable representations, that use language-specific features

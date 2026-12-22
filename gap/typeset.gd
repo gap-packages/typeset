@@ -8,7 +8,7 @@
 #! that can be implemented for numerous typesetting languages as a standardised
 #! way to generate renderable strings.
 #!
-#! At it's core, it implements the function <Ref Func="Typeset" /> which
+#! At its core, it implements the function <Ref Func="Typeset" /> which
 #! makes use of typesetting language-specific functions to generate format
 #! strings. These strings are then populated with a list of the semantic
 #! features of the &GAP; objects they represent, which is obtained from the
@@ -53,7 +53,7 @@ SetInfoLevel(InfoTypeset, 2);
 #!                          (but different values), or `false` if all options are
 #!                          to stay the same between sub-calls. Options merging is
 #!                          handled by <Ref Func="MergeSubOptions" />.       (default - `false`)
-#!  either by specifying each options as an individual GAP options like below:
+#!  either by specifying each option as an individual GAP option like below:
 #!
 #! @BeginExampleSession
 #! gap> Typeset([[1, 2], [2, 1]] : LDelim := "[", ReturnStr := true);
@@ -96,7 +96,7 @@ DeclareGlobalFunction("TypesetInternal");
 #! @Description
 #!   Generates the arguments describing the semantic definition of the passed &GAP;
 #!   object <A>obj</A>. This returns a list that can be used to populate a format string in any
-#!   mark-up language. If no method is installed for a type, it will fallback to returning the
+#!   mark-up language. If no method is installed for a type, it will fall back to returning the
 #!   list [ ViewString(obj) ].
 #!
 #! @Arguments obj

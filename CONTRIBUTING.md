@@ -62,13 +62,13 @@ Tests should also be contained within their own language-specific directory unde
 
 Extending the package to support other GAP types (that may be implemented in other packages, or just not currently supported in the latest version) follows a slightly different process. 
 
-If you're looking to support a type implemented in another package, first decide if it's worth simply implementing the framework in the other package and making `typeset` a dependency. If not, it is preferred that support for these external packages are kept in separate files named after the package itself under the `gap` sub-directory.
+If you're looking to support a type implemented in another package, first decide if it's worth simply implementing the framework in the other package and making `typeset` a dependency. If not, it is preferred that support for these external packages is kept in separate files named after the package itself under the `gap` sub-directory.
 
 To ensure the implemented methods are only installed if the external package is available, ensure you add a call to `IsPackageMarkedForLoading` when adding the new files to [init.g](init.g) and [read.g](read.g).
 
 If you're looking to simply add support for a type that is available as part of the GAP core distribution, then feel free to make additions to the files [gap/typeset.gi](gap/typeset.gi) and [gap/typeset.gd](gap/typeset.gd).
 
-As supporting new types is seen as language-agnostic, the main concern for you as a developer will be installing a new method for the operation `GenArgs`. At it's core, this method should return a **list** of strings that would likely be used to populate a template string representing this new type regardless of the typesetting language. 
+As supporting new types is seen as language-agnostic, the main concern for you as a developer will be installing a new method for the operation `GenArgs`. At its core, this method should return a **list** of strings that would likely be used to populate a template string representing this new type regardless of the typesetting language. 
 
 Of course, it may not always be possible to make this method perfectly generic, and if that is the case make sure to document exactly what else a developer would need to add to integrate your method into their implementation.
 
@@ -113,7 +113,7 @@ When you're finished with the changes, create a pull request, also known as a PR
 Once you submit your PR, a Docs team member will review your proposal. We may ask questions or request additional information.
 - We may ask for changes to be made before a PR can be merged, either using [suggested changes](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request) or pull request comments. You can apply suggested changes directly through the UI. You can make any other changes in your fork, then commit them to your branch.
 - As you update your PR and apply changes, mark each conversation as [resolved](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations).
-- If you run into any merge issues, checkout this [git tutorial](https://github.com/skills/resolve-merge-conflicts) to help you resolve merge conflicts and other issues.
+- If you run into any merge issues, check out this [git tutorial](https://github.com/skills/resolve-merge-conflicts) to help you resolve merge conflicts and other issues.
 
 ### Your PR is merged!
 
